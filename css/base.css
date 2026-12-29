@@ -1,0 +1,29 @@
+@font-face{font-family:"Poiret One";src:url(../fuentes/poiret-one-latin-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(../fuentes/alegreya-sans-latin-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(../fuentes/alegreya-sans-latin-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{
+  --blanco:#FFFFFF;--marfil:#F2EAE1;--sombra:#DCD4CB;--arena:#CDB79F;--carbon:#2E2E2E;--pizarra:#373941;--hilo:#B0842F;
+  --alambre:"Poiret One","Century Gothic",sans-serif;--texto:"Alegreya Sans","Segoe UI",sans-serif;
+  --margen:clamp(1.25rem,4.5vw,4.5rem)
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{background:var(--blanco);color:var(--carbon);font:400 1.1875rem/1.5 var(--texto);overflow-x:hidden;font-variant-numeric:lining-nums}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+h1,h2,h3{font-family:var(--alambre);font-weight:400;line-height:1.08;text-wrap:balance;-webkit-text-stroke:.45px currentColor}
+h1{font-size:clamp(2.7rem,5.1vw,5.1rem)}
+h2{font-size:clamp(2.2rem,4vw,3.9rem)}
+h3{font-size:1.6rem;line-height:1.2}
+p{max-width:58ch;text-wrap:pretty}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--carbon);outline-offset:3px}
+.oscuro :focus-visible{outline-color:var(--marfil)}
+.boton{display:inline-block;padding:.8rem 1.5rem;background:var(--carbon);color:var(--marfil);font-weight:700;text-decoration:none;border:1px solid var(--carbon)}
+.boton:hover{background:var(--pizarra)}
+.oscuro .boton{background:var(--marfil);color:var(--carbon);border-color:var(--marfil)}
+.hilo{fill:none;stroke:var(--hilo);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* Unifica las fotos de fondo gris con el blanco de la marca */
+.foto-gris{background:var(--blanco);overflow:hidden}
+.foto-gris img{width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;filter:sepia(.14) brightness(1.36) contrast(1.08)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
